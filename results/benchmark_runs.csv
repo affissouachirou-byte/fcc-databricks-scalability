@@ -1,0 +1,13 @@
+operation,dataset,run,elapsed_seconds
+duplicate_exclusion_count,1M,1,0.74
+duplicate_exclusion_count,1M,2,0.67
+duplicate_exclusion_count,1M,3,0.69
+duplicate_exclusion_count,10M,1,4.62
+duplicate_exclusion_count,10M,2,4.56
+duplicate_exclusion_count,10M,3,4.60
+analytical_transformation_collect,1M,1,0.84
+analytical_transformation_collect,1M,2,0.87
+analytical_transformation_collect,1M,3,0.81
+analytical_transformation_collect,10M,1,3.33
+analytical_transformation_collect,10M,2,3.27
+analytical_transformation_collect,10M,3,3.31
